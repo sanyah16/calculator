@@ -98,8 +98,18 @@
         function divide() {
             var a = Number(document.getElementById("num1").value);
             var b = Number(document.getElementById("num2").value);
+
+            if (b === 0) {
+                alert("cannot divide by zero"); 
+                return;
+            }
+
+
             document.getElementById("result").innerHTML = a / b;
         }
+
+
+
     </script>
 
 </body>
